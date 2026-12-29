@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" role="img" aria-label="Ilustrasi integrasi reservasi dan pembayaran">
+  <rect width="620" height="520" rx="30" fill="#0E1116"/>
+  <circle cx="536" cy="74" r="96" fill="#2F5BFF"/>
+  <circle cx="78" cy="450" r="110" fill="#C9F25B"/>
+  <g transform="rotate(-7 250 230)">
+    <rect x="52" y="96" width="272" height="320" rx="20" fill="#F5F0E6"/>
+    <rect x="76" y="122" width="120" height="16" rx="8" fill="#0E1116"/>
+    <rect x="76" y="158" width="224" height="34" rx="10" fill="#C9F25B"/>
+    <rect x="76" y="208" width="224" height="14" rx="7" fill="#0E1116" opacity=".25"/>
+    <rect x="76" y="238" width="180" height="14" rx="7" fill="#0E1116" opacity=".18"/>
+    <rect x="76" y="282" width="96" height="14" rx="7" fill="#0E1116" opacity=".25"/>
+    <rect x="76" y="310" width="110" height="14" rx="7" fill="#0E1116" opacity=".18"/>
+    <rect x="76" y="352" width="224" height="40" rx="12" fill="#FF5A36"/>
+    <path d="M212 352v40" stroke="#0E1116" stroke-width="4" stroke-dasharray="5 6"/>
+  </g>
+  <g transform="rotate(8 400 300)">
+    <rect x="300" y="160" width="262" height="240" rx="20" fill="#FFFFFF" stroke="#0E1116" stroke-width="6"/>
+    <rect x="300" y="160" width="262" height="58" rx="20" fill="#2F5BFF"/>
+    <rect x="300" y="192" width="262" height="26" fill="#2F5BFF"/>
+    <circle cx="330" cy="189" r="9" fill="#C9F25B"/>
+    <rect x="326" y="246" width="150" height="18" rx="9" fill="#0E1116"/>
+    <rect x="326" y="282" width="208" height="12" rx="6" fill="#0E1116" opacity=".22"/>
+    <rect x="326" y="306" width="164" height="12" rx="6" fill="#0E1116" opacity=".22"/>
+    <rect x="326" y="340" width="104" height="30" rx="10" fill="#C9F25B" stroke="#0E1116" stroke-width="4"/>
+    <path d="M352 355h50" stroke="#0E1116" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="516" cy="354" r="20" fill="#00BFA6"/>
+    <path d="m507 354 7 7 12-14" fill="none" stroke="#0E1116" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="246" y="282" width="92" height="64" rx="18" fill="#FFC53D" stroke="#0E1116" stroke-width="6"/>
+  <path d="M280 298v32m-14-16h28" stroke="#0E1116" stroke-width="7" stroke-linecap="round"/>
+  <path d="M356 104c22 6 44 22 58 44" fill="none" stroke="#C9F25B" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <circle cx="424" cy="160" r="10" fill="#C9F25B"/>
+  <circle cx="536" cy="74" r="34" fill="#FF5A36"/>
+  <path d="M524 74h24m-12-12v24" stroke="#0E1116" stroke-width="6" stroke-linecap="round"/>
+</svg>

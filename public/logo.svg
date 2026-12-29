@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="Aruna Hospitality Cloud">
+  <rect width="56" height="56" rx="15" fill="#0E1116"/>
+  <path d="M12 42 26.4 12h5.2L46 42h-7.8l-2.6-6.2H22.4L19.8 42H12Zm12.3-12.3h7.8l-3.9-9.4-3.9 9.4Z" fill="#C9F25B"/>
+  <circle cx="42" cy="15" r="5" fill="#FF5A36"/>
+  <text x="68" y="30" font-family="'Space Grotesk','Inter',sans-serif" font-size="24" font-weight="700" letter-spacing="1.5" fill="#0E1116">ARUNA</text>
+  <text x="68" y="45" font-family="'Inter',sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2" fill="#5B6470">HOSPITALITY CLOUD</text>
+</svg>

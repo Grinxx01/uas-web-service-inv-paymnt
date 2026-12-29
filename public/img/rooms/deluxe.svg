@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Ilustrasi kamar deluxe">
+  <rect width="800" height="520" fill="#0E1116"/>
+  <rect x="0" y="372" width="800" height="148" fill="#18202B"/>
+  <rect x="58" y="54" width="310" height="238" rx="18" fill="#FF5A36"/>
+  <rect x="84" y="80" width="258" height="186" rx="10" fill="#FFB09E"/>
+  <circle cx="270" cy="132" r="32" fill="#C9F25B"/>
+  <path d="M84 212c56-42 110-42 160 0 32 26 64 32 98 22v32H84v-54Z" fill="#0E1116" opacity=".28"/>
+  <rect x="84" y="158" width="258" height="14" fill="#0E1116" opacity=".55"/>
+  <rect x="510" y="72" width="210" height="140" rx="16" fill="#C9F25B"/>
+  <rect x="532" y="94" width="166" height="96" rx="8" fill="#0E1116"/>
+  <text x="615" y="154" text-anchor="middle" font-family="'Space Grotesk',sans-serif" font-size="34" font-weight="700" fill="#C9F25B">DELUXE</text>
+  <rect x="150" y="312" width="520" height="150" rx="22" fill="#F5F0E6"/>
+  <rect x="120" y="262" width="160" height="98" rx="26" fill="#FFFFFF" stroke="#F5F0E6" stroke-width="8"/>
+  <rect x="184" y="288" width="486" height="86" rx="22" fill="#FFFFFF" stroke="#F5F0E6" stroke-width="8"/>
+  <rect x="200" y="382" width="36" height="30" rx="6" fill="#F5F0E6"/>
+  <rect x="620" y="382" width="36" height="30" rx="6" fill="#F5F0E6"/>
+  <rect x="130" y="440" width="590" height="18" rx="9" fill="#2F5BFF"/>
+  <rect x="404" y="300" width="190" height="58" rx="12" fill="#C9F25B"/>
+  <path d="M436 329h126" stroke="#0E1116" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <rect x="646" y="258" width="64" height="52" rx="10" fill="#FFC53D"/>
+  <circle cx="678" cy="284" r="10" fill="#0E1116"/>
+  <path d="M700 452c0-38 22-64 50-70v70h-50Z" fill="#FF5A36"/>
+</svg>
